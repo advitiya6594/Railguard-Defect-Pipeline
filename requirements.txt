@@ -1,0 +1,16 @@
+# Core
+numpy
+pandas
+
+# Spark
+pyspark
+
+# Deep learning + CV
+torch
+torchvision
+ultralytics  # YOLOv8
+
+# Utils
+opencv-python
+tqdm
+
